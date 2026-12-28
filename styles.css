@@ -282,15 +282,15 @@ html[data-season="new-year"] .hero-scrim {
 .hero-content {
   position: relative;
   z-index: 3;
-  max-width: 780px;
+  max-width: 860px;
 }
 
 .hero-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 7vw, 5.25rem);
+  font-size: clamp(2.35rem, 6vw, 4.75rem);
   font-weight: 700;
-  line-height: 0.98;
+  line-height: 1.02;
   letter-spacing: -0.03em;
   color: var(--ink-on-dark);
 }
